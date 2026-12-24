@@ -189,7 +189,7 @@ def bfs_distances(graph, start):
 - [x] Invert Binary Tree
 - [x] Binary Tree Level Order Traversal (BFS)
 - [ ] Validate Binary Search Tree
-- [x] Number of Islands (DFS on a grid)
+- [x] Number of Islands (DFS with recursion + BFS on a grid)
 - [ ] Rotting Oranges (BFS on a grid)
 - [ ] Clone Graph
 
